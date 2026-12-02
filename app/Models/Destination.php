@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Destination extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'name',
+        'description',
+        'photo_path',
+        'facilities',
+        'is_active',
+    ];
+
+    protected $casts = [
+        'facilities' => 'array',
+        'is_active' => 'boolean',
+    ];
+}
